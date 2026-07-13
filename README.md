@@ -128,14 +128,6 @@ CHH摸鱼助手(excel) (darkelf123/chh-to-excel)
 
 继承自上游项目的 MIT 许可。如果你基于本脚本做修改,请保留原作者署名。
 
-## 🗺️ Roadmap
-
-- [ ] 发布到 [Greasy Fork](https://greasyfork.org/) (自动更新 + 评论)
-- [ ] 支持其他 Discuz! X3.5 论坛(泛化匹配)
-- [ ] 自定义配色(从绿色改成 Office Blue / 暗色等)
-- [ ] 公式栏增强:鼠标悬停时自动复制面包屑路径
-- [ ] 导出当前帖子为真实的 `.xlsx` 文件(满足"看见 Excel 就想双击打开"的强迫症)
-- [ ] 配合 `?page=N` 动态 URL,真正实现 Sheet 翻页而无需刷新
 
 ## 🐛 已知问题
 
