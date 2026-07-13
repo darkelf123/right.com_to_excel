@@ -7,14 +7,7 @@
 把恩山无线论坛 ([right.com.cn](https://www.right.com.cn/)) 伪装成 Excel 表格的 Tampermonkey 脚本。
 老板路过,屏幕上只有一个 `2026_Notes.xlsx - Excel` —— 一个合格的摸鱼工具,就该长这样。
 
-## 📋 预览
 
-<img width="1906" height="952" alt="image" src="https://github.com/user-attachments/assets/45914b49-f631-4bfb-858f-1a3939a363ea" />
-
-
-右上角两个浮动按钮 (Excel 绿,融入整体):
-  [摸鱼模式]  [全局图片]   ← 配色跟顶部一脉相承,不会被一眼看穿
-```
 
 ## ✨ 特性
 
